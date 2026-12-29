@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tukang Kayu Furniture - Jasa Furniture Custom & Kayu Solid</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">Tukang Kayu<span>.id</span></a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#beranda">Beranda</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#portofolio">Portofolio</a>
+          <a href="#konsultasi">Konsultasi</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+      <div class="container hero-content">
+        <h1>Wujudkan Furniture Kayu Impian Sesuai Ukuran Ruangan Anda</h1>
+        <p>
+          Spesialis pembuatan kitchen set, lemari, meja, hingga rak dinding dari
+          kayu solid pilihan dengan pengerjaan rapi dan bergaransi.
+        </p>
+        <div class="hero-buttons">
+          <a href="#konsultasi" class="btn btn-primary">Konsultasi Gratis</a>
+          <a href="#portofolio" class="btn btn-outline">Lihat Portofolio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Layanan -->
+    <section id="layanan" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Layanan Kami</h2>
+          <p>
+            Menyediakan solusi pertukangan kayu untuk rumah, kafe, dan kantor
+            Anda.
+          </p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">🍳</div>
+            <h3>Kitchen Set Custom</h3>
+            <p>
+              Desain fungsional dan tahan lembap menggunakan kayu jati, mahoni,
+              atau multiplek finishing HPL/duco.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🛏️</div>
+            <h3>Interior Kamar</h3>
+            <p>
+              Lemari pakaian built-in, dipan tempat tidur, nakas, dan meja rias
+              minimalis sesuai dimensi kamar.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🪑</div>
+            <h3>Meja & Kursi Kafe</h3>
+            <p>
+              Set meja makan, meja kerja, hingga kursi estetik dengan finishing
+              natural yang menonjolkan serat kayu.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🔧</div>
+            <h3>Renovasi & Servis Kayu</h3>
+            <p>
+              Perbaikan pintu, jendela, kusen, serta refinishing ulang furniture
+              lama agar kembali seperti baru.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portofolio -->
+    <section id="portofolio" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Portofolio Proyek</h2>
+          <p>
+            Beberapa hasil karya yang telah kami selesaikan untuk pelanggan.
+          </p>
+        </div>
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="dapur">Kitchen Set</button>
+          <button class="filter-btn" data-filter="ruang-tamu">
+            Ruang Tamu
+          </button>
+          <button class="filter-btn" data-filter="kamar">Kamar Tidur</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Item 1 -->
+          <div
+            class="portfolio-item"
+            data-category="dapur"
+            data-title="Kitchen Set Jati Natural"
+            data-material="Kayu Jati & Finishing Melamik"
+            data-desc="Kitchen set huruf L dengan sentuhan kayu jati natural yang hangat dan ruang penyimpanan maksimal."
+          >
+            <img
+              src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80"
+              alt="Kitchen Set Jati Natural"
+            />
+            <div class="portfolio-info">
+              <h3>Kitchen Set Jati Natural</h3>
+              <span>Kitchen Set</span>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div
+            class="portfolio-item"
+            data-category="ruang-tamu"
+            data-title="Meja Makan Kayu Solid"
+            data-material="Kayu Trembesi & Kaki Besi Hollow"
+            data-desc="Meja makan ukuran 200x90 cm dengan tepi alami (live edge) yang kokoh dan elegan."
+          >
+            <img
+              src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=800&q=80"
+              alt="Meja Makan Kayu Solid"
+            />
+            <div class="portfolio-info">
+              <h3>Meja Makan Kayu Solid</h3>
+              <span>Ruang Tamu</span>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div
+            class="portfolio-item"
+            data-category="kamar"
+            data-title="Dipan & Nakas Minimalis"
+            data-material="Kayu Sungkai Natural"
+            data-desc="Set tempat tidur gaya Japandi lengkap dengan dua nakas gantung hemat ruang."
+          >
+            <img
+              src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80"
+              alt="Dipan & Nakas Minimalis"
+            />
+            <div class="portfolio-info">
+              <h3>Dipan & Nakas Minimalis</h3>
+              <span>Kamar Tidur</span>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div
+            class="portfolio-item"
+            data-category="ruang-tamu"
+            data-title="Rak Dinding & Credenza"
+            data-material="Multiplek Veneer Jati"
+            data-desc="Credenza TV minimalis dengan kombinasi pintu geser rotan dan laci penyimpanan kabel tersembunyi."
+          >
+            <img
+              src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80"
+              alt="Rak Dinding & Credenza"
+            />
+            <div class="portfolio-info">
+              <h3>Rak Dinding & Credenza</h3>
+              <span>Ruang Tamu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Konsultasi / Kontak -->
+    <section id="konsultasi" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Konsultasikan Kebutuhan Anda</h2>
+          <p>
+            Punya desain sendiri atau ingin survei pengukuran langsung ke
+            lokasi? Isi formulir di samping dan tim kami akan membalas melalui
+            WhatsApp.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <strong>Workshop:</strong> Jl. Pengrajin Kayu No. 12, Indonesia
+            </li>
+            <li>
+              <strong>Jam Operasional:</strong> Senin – Sabtu (08.00 – 17.00
+              WIB)
+            </li>
+            <li><strong>WhatsApp:</strong> +62 812-3456-7890</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="waForm">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input
+              type="text"
+              id="nama"
+              required
+              placeholder="Contoh: Budi Santoso"
+            />
+          </div>
+          <div class="form-group">
+            <label for="produk">Jenis Furniture</label>
+            <select id="produk">
+              <option value="Kitchen Set Custom">Kitchen Set Custom</option>
+              <option value="Lemari / Interior Kamar">
+                Lemari / Interior Kamar
+              </option>
+              <option value="Meja & Kursi">Meja & Kursi</option>
+              <option value="Rak Dinding / Dekorasi">
+                Rak Dinding / Dekorasi
+              </option>
+              <option value="Servis / Renovasi Kayu">
+                Servis / Renovasi Kayu
+              </option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pesan">Detail Ukuran / Permintaan</label>
+            <textarea
+              id="pesan"
+              rows="4"
+              required
+              placeholder="Tuliskan perkiraan ukuran, jenis kayu, atau lokasi Anda..."
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            Kirim via WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Tukang Kayu Furniture. Seluruh hak cipta dilindungi.</p>
+      </div>
+    </footer>
+
+    <!-- Modal Detail Portofolio -->
+    <div class="modal" id="portfolioModal">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose">&times;</button>
+        <img id="modalImg" src="" alt="" />
+        <div class="modal-body">
+          <h3 id="modalTitle"></h3>
+          <p class="modal-material">
+            <strong>Material:</strong> <span id="modalMaterial"></span>
+          </p>
+          <p id="modalDesc"></p>
+          <a href="#konsultasi" class="btn btn-primary" id="modalOrderBtn"
+            >Pesan Model Serupa</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/6281234567890?text=Halo%20Tukang%20Kayu%20Furniture,%20saya%20ingin%20konsultasi%20pembuatan%20furniture."
+      class="wa-float"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat WhatsApp"
+    >
+      Chat WA
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
